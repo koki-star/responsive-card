@@ -10,7 +10,7 @@ A small React + Vite project that tracks the browser window size and updates a r
 
 ## Project structure
 
-```text
+```
 responsive-card/
 ├── src/
 │   ├── App.jsx
@@ -24,15 +24,6 @@ responsive-card/
 ├── package-lock.json
 ├── .gitignore
 └── README.md
-```
-
-## Scripts
-
-```bash
-npm run dev
-npm run build
-npm run preview
-npm run lint
 ```
 
 ## Run locally
